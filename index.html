@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammadaziz To'lqinboyev - Strategik Reja 2026</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap');
+    
+    :root {
+      --pdp-cyan: #00E0EF;
+      --pdp-dark: #002930;
+      --pdp-white: #FFFFFF;
+    }
+    
+    body { 
+      font-family: 'Plus Jakarta Sans', sans-serif; 
+      overflow: hidden; 
+      background: var(--pdp-white); 
+      color: var(--pdp-dark);
+    }
+    
+    #bg-canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+    }
+    
+    .slide { 
+      display: none; 
+      height: 100vh; 
+      width: 100vw; 
+      padding: 40px;
+      transition: all 0.5s ease; 
+    }
+    
+    .slide.active { display: flex; }
+    
+    .logo-container {
+      position: fixed;
+      top: 30px;
+      left: 40px;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    
+    .glass {
+      background: rgba(255, 255, 255, 0.6);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(0, 41, 48, 0.1);
+    }
+    
+    .progress-bar { 
+      height: 6px;
+      background: var(--pdp-cyan);
+      transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1); 
+    }
+    
+    .nav-btn {
+      background: var(--pdp-dark);
+      color: white;
+      transition: all 0.3s;
+    }
+    
+    .nav-btn:hover {
+      background: var(--pdp-cyan);
+      color: var(--pdp-dark);
+      transform: translateY(-2px);
+    }
+    
+    .accent-box {
+      border-left: 6px solid var(--pdp-cyan);
+    }
+  </style>
+</head>
+<body class="antialiased">
+  
+  <!-- Background Canvas -->
+  <canvas id="bg-canvas"></canvas>
+  
+  <!-- Logo Section -->
+  <div class="logo-container">
+    <div class="w-10 h-10 bg-[#002930] rounded-xl flex items-center justify-center">
+      <svg width="24" height="24" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M10 10H30V15H15V20H25V25H15V30H10V10Z" fill="#00E0EF"/>
+      </svg>
+    </div>
+    <div class="flex flex-col">
+      <span class="font-extrabold text-xl leading-none tracking-tight">PDP <span class="text-[#00E0EF]">JUNIOR</span></span>
+      <span class="text-[9px] uppercase tracking-[0.2em] font-bold opacity-60">Frontend Department</span>
+    </div>
+  </div>
+  
+  <!-- Progress Bar -->
+  <div class="fixed top-0 left-0 w-full h-1.5 bg-gray-100 z-50">
+    <div id="progress" class="progress-bar" style="width: 0%"></div>
+  </div>
+  
+  <!-- Navigation Buttons -->
+  <div class="fixed bottom-10 right-10 flex gap-4 z-50">
+    <button onclick="prevSlide()" class="p-4 glass rounded-2xl nav-btn shadow-lg">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+    <button onclick="nextSlide()" class="p-4 rounded-2xl nav-btn shadow-lg">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+  </div>
+  
+  <!-- Slide 1: Intro -->
+  <section class="slide active items-center justify-center flex-col text-center">
+    <div class="animate__animated animate__fadeInDown max-w-4xl">
+      <h2 class="text-[#00E0EF] font-bold tracking-[0.3em] uppercase mb-4 text-sm">Head Mentor Vision 2026</h2>
+      <h1 class="text-6xl md:text-8xl font-black text-[#002930] mb-8 leading-tight">Muhammadaziz <br><span class="text-[#00E0EF]">To'lqinboyev</span></h1>
+      <div class="h-1.5 w-24 bg-[#002930] mx-auto mb-8 rounded-full"></div>
+      <p class="text-xl text-gray-500 font-medium">Frontend Head Mentor: 2026-yilgi rivojlanish strategiyasi</p>
+    </div>
+  </section>
+  
+  <!-- Slide 2: Asosiy Maqsad -->
+  <section class="slide items-center justify-center flex-col px-10">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center max-w-6xl w-full">
+      <div class="animate__animated animate__fadeInLeft">
+        <h2 class="text-5xl font-black mb-8 text-[#002930]">Bosh Marra: <br><span class="text-[#00E0EF]">100+ Guruh</span></h2>
+        <p class="text-gray-500 text-lg mb-10 leading-relaxed">2026-yil yakuniga qadar barcha filiallarda barqarorlikni saqlab qolgan holda guruhlar sonini 100 tadan oshirish.</p>
+        <div class="space-y-4">
+          <div class="glass p-5 rounded-2xl flex items-center gap-5 accent-box">
+            <div class="w-14 h-14 bg-[#00E0EF]/10 rounded-xl flex items-center justify-center text-[#00E0EF] text-2xl font-black">8+</div>
+            <p class="font-bold text-[#002930]">Har bir filialda minimum guruhlar soni</p>
+          </div>
+          <div class="glass p-5 rounded-2xl flex items-center gap-5 accent-box">
+            <div class="w-14 h-14 bg-emerald-50 rounded-xl flex items-center justify-center text-emerald-500 text-2xl font-black">0%</div>
+            <p class="font-bold text-[#002930]">Ketib qolish (churn rate) darajasi</p>
+          </div>
+        </div>
+      </div>
+      <div class="relative animate__animated animate__zoomIn">
+        <div class="absolute -inset-10 bg-[#00E0EF]/5 blur-3xl rounded-full"></div>
+        <div class="relative glass p-16 rounded-[40px] border-[#00E0EF]/20 shadow-2xl text-center">
+          <div class="text-[120px] font-black text-[#002930] leading-none mb-2">100</div>
+          <div class="text-lg text-gray-400 font-bold uppercase tracking-widest">Active Groups Target</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Slide 3: O'quv Kontenti & Sifat -->
+  <section class="slide items-center justify-center flex-col px-10">
+    <h2 class="text-4xl font-black mb-16 text-center text-[#002930]">Kontent va <span class="text-[#00E0EF]">Sifat Nazorati</span></h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl w-full">
+      <div class="glass p-8 rounded-[32px] hover:shadow-xl transition-all border-b-8 border-[#002930]">
+        <div class="text-[#00E0EF] mb-6 font-black text-4xl">01</div>
+        <h4 class="font-bold text-xl mb-4">Standardizatsiya</h4>
+        <p class="text-gray-500 text-sm leading-relaxed">Barcha filiallarda bir xil sifatdagi kontent. Ustozlar uchun tayyor va o'ta qulay dars ishlanmalari.</p>
+      </div>
+      <div class="glass p-8 rounded-[32px] hover:shadow-xl transition-all border-b-8 border-[#00E0EF]">
+        <div class="text-[#00E0EF] mb-6 font-black text-4xl">02</div>
+        <h4 class="font-bold text-xl mb-4">Nazorat Tizimi</h4>
+        <p class="text-gray-500 text-sm leading-relaxed">Darslarni muntazam kuzatish (monitoring) va hamma filiallarda yagona yuqori natijani ushlab turish.</p>
+      </div>
+      <div class="glass p-8 rounded-[32px] hover:shadow-xl transition-all border-b-8 border-[#002930]">
+        <div class="text-[#00E0EF] mb-6 font-black text-4xl">03</div>
+        <h4 class="font-bold text-xl mb-4">Online Support</h4>
+        <p class="text-gray-500 text-sm leading-relaxed">Ustozlardagi kamchiliklarni online darslar va yopiq bilim bazasi orqali to'ldirib borish.</p>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Slide 4: Mentor Pipeline -->
+  <section class="slide items-center justify-center flex-col px-10">
+    <div class="max-w-5xl w-full text-center">
+      <h2 class="text-4xl font-black mb-12 text-[#002930]">Yangi <span class="text-[#00E0EF]">Mentorlar Fabrikasi</span></h2>
+      <div class="relative py-16 px-10 glass rounded-[40px]">
+        <div class="absolute top-1/2 left-20 right-20 h-1 bg-gray-100 -translate-y-1/2 hidden md:block"></div>
+        <div class="flex flex-col md:flex-row justify-between relative gap-10">
+          <div class="flex flex-col items-center group">
+            <div class="w-16 h-16 bg-[#002930] text-[#00E0EF] rounded-2xl flex items-center justify-center text-xl font-bold mb-5 z-10 group-hover:scale-110 transition">1</div>
+            <span class="font-bold text-sm">Asistent (2/oy)</span>
+          </div>
+          <div class="flex flex-col items-center group">
+            <div class="w-16 h-16 bg-[#002930] text-[#00E0EF] rounded-2xl flex items-center justify-center text-xl font-bold mb-5 z-10 group-hover:scale-110 transition">2</div>
+            <span class="font-bold text-sm">Kechki tayyorlov</span>
+          </div>
+          <div class="flex flex-col items-center group">
+            <div class="w-16 h-16 bg-[#002930] text-[#00E0EF] rounded-2xl flex items-center justify-center text-xl font-bold mb-5 z-10 group-hover:scale-110 transition">3</div>
+            <span class="font-bold text-sm">Monitoring</span>
+          </div>
+          <div class="flex flex-col items-center group">
+            <div class="w-16 h-16 bg-[#00E0EF] text-[#002930] rounded-2xl flex items-center justify-center text-xl font-bold mb-5 z-10 group-hover:scale-110 transition">✔</div>
+            <span class="font-bold text-sm">Full Mentor</span>
+          </div>
+        </div>
+      </div>
+      <p class="mt-12 text-gray-400 text-lg max-w-3xl mx-auto">Har bir filial ustozlarini online kechki darslar orqali mukammal mentorlikka tayyorlash tizimi.</p>
+    </div>
+  </section>
+  
+  <!-- Slide 5: Motivatsiya & Community -->
+  <section class="slide items-center justify-center flex-col px-10">
+    <div class="max-w-6xl w-full grid grid-cols-1 md:grid-cols-2 gap-10">
+      <div class="p-10 rounded-[40px] bg-[#002930] text-white shadow-2xl relative overflow-hidden group">
+        <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-[#00E0EF]/10 rounded-full group-hover:scale-150 transition duration-700"></div>
+        <h3 class="text-3xl font-black mb-8 text-[#00E0EF]">Engagement</h3>
+        <ul class="space-y-6 text-gray-300">
+          <li class="flex items-center gap-4">
+            <span class="w-2 h-2 bg-[#00E0EF] rounded-full"></span> Har 3 oyda Frontend Hackathon
+          </li>
+          <li class="flex items-center gap-4">
+            <span class="w-2 h-2 bg-[#00E0EF] rounded-full"></span> Filiallararo musobaqalar
+          </li>
+          <li class="flex items-center gap-4">
+            <span class="w-2 h-2 bg-[#00E0EF] rounded-full"></span> O'quvchilar "Leaderboard" tizimi
+          </li>
+        </ul>
+      </div>
+      <div class="p-10 rounded-[40px] glass border-2 border-[#002930]/5 shadow-xl">
+        <h3 class="text-3xl font-black mb-6 text-[#002930]">Startup & Tajriba</h3>
+        <p class="text-gray-500 mb-8 leading-relaxed italic">"Ustozlar faqat dars o'tmaydi, ular Mentorlar jamoasi bo'lib real startup loyihalarda ishtirok etishadi."</p>
+        <div class="bg-[#002930]/5 p-6 rounded-2xl border-l-4 border-[#00E0EF]">
+          <code class="text-[#002930] font-bold">Mentor Professional Portfolio++</code>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Slide 6: AI Integratsiya -->
+  <section class="slide items-center justify-center flex-col px-10">
+    <div class="text-center mb-16">
+      <h2 class="text-5xl font-black mb-4 text-[#002930]">AI bilan <span class="text-[#00E0EF]">Yangi Davr</span></h2>
+      <p class="text-gray-400 text-lg">Bozorda to'xtab qolmaslik uchun Frontend yo'nalishiga AI vositalarini integratsiya qilish</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl">
+      <div class="glass p-8 rounded-[35px] flex gap-8 items-center border-l-8 border-[#00E0EF] hover:shadow-lg transition">
+        <div class="text-6xl">🤖</div>
+        <div>
+          <h4 class="font-black text-xl mb-2 text-[#002930]">AI-Driven Coding</h4>
+          <p class="text-sm text-gray-500 leading-relaxed">O'quvchilarga AI bilan to'g'ri ishlashni (prompt engineering) o'rgatish orqali samaradorlikni oshirish.</p>
+        </div>
+      </div>
+      <div class="glass p-8 rounded-[35px] flex gap-8 items-center border-l-8 border-[#002930] hover:shadow-lg transition">
+        <div class="text-6xl">⚡</div>
+        <div>
+          <h4 class="font-black text-xl mb-2 text-[#002930]">Sotuv Strategiyasi</h4>
+          <p class="text-sm text-gray-500 leading-relaxed">Trenddagi AI texnologiyalarni qo'shish orqali kurs jozibadorligini va sotuvlarni saqlab qolish.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Slide 7: Yakun -->
+  <section class="slide items-center justify-center flex-col text-center px-4">
+    <div class="animate__animated animate__zoomIn max-w-3xl">
+      <h2 class="text-5xl font-black mb-10 italic text-[#002930]">"Kelajakni kutmaymiz, uni o'zimiz quramiz!"</h2>
+      <div class="w-32 h-1.5 bg-[#00E0EF] mx-auto mb-10 rounded-full"></div>
+      <div class="p-10 glass rounded-[40px] shadow-2xl border-2 border-[#00E0EF]/20">
+        <p class="text-3xl font-black text-[#002930] mb-2">Muhammadaziz To'lqinboyev</p>
+        <p class="text-[#00E0EF] font-bold uppercase tracking-widest text-sm">PDP Junior Frontend Head Mentor</p>
+      </div>
+      <div class="mt-12 flex justify-center gap-6">
+        <div class="px-8 py-3 bg-[#002930] text-white rounded-full font-bold shadow-lg">Vision 2026</div>
+        <div class="px-8 py-3 glass rounded-full font-bold text-[#002930] border-2 border-[#00E0EF]">100+ Groups</div>
+      </div>
+    </div>
+  </section>
+  
+  <script>
+    // Interactive Particles Background
+    const canvas = document.getElementById('bg-canvas');
+    const ctx = canvas.getContext('2d');
+    let particles = [];
+    const particleCount = 60;
+    
+    function initCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      particles = [];
+      for (let i = 0; i < particleCount; i++) {
+        particles.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          vx: (Math.random() - 0.5) * 1,
+          vy: (Math.random() - 0.5) * 1,
+          size: Math.random() * 3 + 1
+        });
+      }
+    }
+    
+    function drawParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.fillStyle = 'rgba(0, 224, 239, 0.2)';
+      ctx.strokeStyle = 'rgba(0, 41, 48, 0.05)';
+      
+      particles.forEach((p, i) => {
+        p.x += p.vx;
+        p.y += p.vy;
+        
+        if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
+        if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+        
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+        ctx.fill();
+        
+        for (let j = i + 1; j < particles.length; j++) {
+          const p2 = particles[j];
+          const dist = Math.hypot(p.x - p2.x, p.y - p2.y);
+          if (dist < 150) {
+            ctx.beginPath();
+            ctx.lineWidth = 1;
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(p2.x, p2.y);
+            ctx.stroke();
+          }
+        }
+      });
+      requestAnimationFrame(drawParticles);
+    }
+    
+    window.addEventListener('resize', initCanvas);
+    initCanvas();
+    drawParticles();
+    
+    // Slide Navigation Logic
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    const progress = document.getElementById('progress');
+    
+    function updateSlide() {
+      slides.forEach((slide, index) => {
+        slide.classList.toggle('active', index === currentSlide);
+        if (index === currentSlide) {
+          const animElems = slide.querySelectorAll('.animate__animated');
+          animElems.forEach(el => {
+            const animation = el.classList[1];
+            el.classList.remove(animation);
+            void el.offsetWidth;
+            el.classList.add(animation);
+          });
+        }
+      });
+      const percent = (currentSlide / (slides.length - 1)) * 100;
+      progress.style.width = percent + '%';
+    }
+    
+    function nextSlide() {
+      if (currentSlide < slides.length - 1) {
+        currentSlide++;
+        updateSlide();
+      }
+    }
+    
+    function prevSlide() {
+      if (currentSlide > 0) {
+        currentSlide--;
+        updateSlide();
+      }
+    }
+    
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'Enter') nextSlide();
+      if (e.key === 'ArrowLeft') prevSlide();
+    });
+    
+    let touchstartX = 0;
+    document.addEventListener('touchstart', e => touchstartX = e.changedTouches[0].screenX);
+    document.addEventListener('touchend', e => {
+      const touchendX = e.changedTouches[0].screenX;
+      if (touchendX < touchstartX - 70) nextSlide();
+      if (touchendX > touchstartX + 70) prevSlide();
+    });
+    
+    updateSlide();
+  </script>
+</body>
+</html>
